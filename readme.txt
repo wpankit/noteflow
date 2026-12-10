@@ -3,8 +3,8 @@ Contributors: ankitmaru
 Donate link: https://wpankit.com/
 Tags: notes, admin notes, collaboration, editorial, checklist
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 2.0.1
+Tested up to: 7.2
+Stable tag: 2.0.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -175,6 +175,10 @@ Your notes are kept, in case you install NoteFlow again. To remove everything, t
 22. Settings: choose who can use NoteFlow and which modules are on.
 
 == Changelog ==
+
+= 2.0.2 - 2026-12-10 =
+
+* Changed: tested with WordPress 7.2.
 
 = 2.0.1 - 2026-09-25 =
 
